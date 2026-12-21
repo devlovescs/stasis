@@ -1,3 +1,14 @@
+## ⚠️ Repository Moved to bitzzdev Organization
+
+This repository has been moved to the **bitzzdev organization**.
+
+**New location:** https://github.com/bitzzdev/stasis
+
+Please use the organization repository for all future work. This personal repository is kept for reference only.
+
+---
+
+
 # Stasis
 
 Stasis is a Fabric server-side performance mod that reduces BlockEntity tick load with an activity-aware scheduler.
